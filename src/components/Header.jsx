@@ -4,21 +4,10 @@ function Header() {
   return (
     <header>
       <nav>
-        <h1>Pokémon Battle Arena</h1>
-        <ul>
-          <li>
-            <Link to="/">Home</Link>
-          </li>
-          <li>
-            <Link to="/roster">My Roster</Link>
-          </li>
-          <li>
-            <Link to="/battle">Battle</Link>
-          </li>
-          <li>
-            <Link to="/leaderboard">Leaderboard</Link>
-          </li>
-        </ul>
+        <Link to="/">Home</Link>
+        <Link to="/roster">My Roster</Link>
+        <Link to="/battle">Battle</Link>
+        <Link to="/leaderboard">Leaderboard</Link>
       </nav>
     </header>
   );

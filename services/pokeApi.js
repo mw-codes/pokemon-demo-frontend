@@ -1,7 +1,7 @@
 const POKE_API_BASE = "https://pokeapi.co/api/v2";
 
 // Hole Liste von Pokemon
-export const getPokemonList = async (limit = 20, offset = 0) => {
+export const getPokemonList = async (limit = 151, offset = 0) => {
   try {
     const response = await fetch(
       `${POKE_API_BASE}/pokemon?limit=${limit}&offset=${offset}`

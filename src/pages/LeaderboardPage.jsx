@@ -22,7 +22,7 @@ function LeaderboardPage() {
 
   return (
     <div style={{ padding: "20px", maxWidth: "600px", margin: "0 auto" }}>
-      <h1>🏆 Leaderboard</h1>
+      <h1>Leaderboard</h1>
 
       {scores.length === 0 ? (
         <p>No scores yet. Be the first to play!</p>
@@ -71,7 +71,7 @@ function LeaderboardPage() {
           borderRadius: "10px",
         }}
       >
-        <h3>🎮 How to Play</h3>
+        <h3>How to Play</h3>
         <ol>
           <li>Choose your Pokemon team</li>
           <li>Battle against random opponents</li>
